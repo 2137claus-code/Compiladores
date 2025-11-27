@@ -1,0 +1,41 @@
+/*body{
+    background-image: url(foto\ de\ mi.jpeg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+
+      height: 2px;
+width: 2px;
+}*/
+
+.contenedor {
+
+    background-image: url(imaag.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 800px;
+width: 1400px;
+}
+
+.contenedor-foto {
+    width: 400px; 
+    height: 400px; 
+    border: 3px solid #333; 
+    overflow: hidden; 
+    border-radius: 50%; 
+    
+  
+    position: fixed; 
+    top: 100px;
+    right: 20px;
+}
+
+.contenedor-foto img {
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+    display: block; 
+}
+
